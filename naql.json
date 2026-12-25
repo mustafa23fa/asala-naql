@@ -1,0 +1,1 @@
+{"name": "الأصالة - النقل والتركيب", "short_name": "النقل والتركيب", "start_url": "./", "scope": "./", "display": "standalone", "dir": "rtl", "lang": "ar", "background_color": "#8d0b16", "theme_color": "#8d0b16", "icons": [{"src": "naql-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "naql-512.png", "sizes": "512x512", "type": "image/png"}]}
